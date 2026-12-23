@@ -9,7 +9,7 @@
     "DisableProfileImport": false,
     "DisableSetDesktopBackground": true,
     "ManualAppUpdateOnly": false,
-    "DisableAppUpdate": true,
+    "DisableAppUpdate": false,
     "DontCheckDefaultBrowser": true,
     "PasswordManagerEnabled": false,
     "OfferToSaveLogins": false,
