@@ -11,7 +11,7 @@ Lanceur C# natif et guide pour rendre Mozilla Firefox 100 % portable sous Window
 
 ### 1. Extraire les fichiers du navigateur
 
-1. Téléchargez le programme d'installation complet de [Mozilla Firefox (`.exe`)](https://www.firefox.com/fr/download/all/) pour Windows depuis le site officiel.
+1. Téléchargez le programme d'installation complet de [Mozilla Firefox (.exe)](https://www.firefox.com/fr/download/all/) pour Windows depuis le site officiel.
 2. Ouvrez l'archive avec **7-Zip** et extrayez le contenu du dossier `core\` dans un sous-répertoire nommé `App\`.
 
 ### 2. Organisation des fichiers
